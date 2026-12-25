@@ -1,0 +1,9 @@
+{
+  "name": "repohive-e2e-smoke",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test/calc.test.js"
+  }
+}

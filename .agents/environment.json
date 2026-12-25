@@ -1,0 +1,7 @@
+{
+  "baseImage": "node:22-slim",
+  "setupCommands": [],
+  "envAllowlist": [],
+  "networkAllowlist": [],
+  "timeoutSeconds": 900
+}
