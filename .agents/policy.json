@@ -31,7 +31,7 @@
   },
   "agents": {
     "triage": {
-      "requireWriteApproval": false,
+      "requireWriteApproval": true,
       "enabled": true,
       "allow": [
         "**"
@@ -46,7 +46,7 @@
       "model": null
     },
     "fix": {
-      "requireWriteApproval": false,
+      "requireWriteApproval": true,
       "enabled": true,
       "allow": [
         "**"
@@ -61,7 +61,7 @@
       "model": null
     },
     "review": {
-      "requireWriteApproval": false,
+      "requireWriteApproval": true,
       "enabled": true,
       "allow": [
         "**"
@@ -76,7 +76,7 @@
       "model": null
     },
     "rebase": {
-      "requireWriteApproval": false,
+      "requireWriteApproval": true,
       "enabled": true,
       "allow": [
         "**"
@@ -91,7 +91,7 @@
       "model": null
     },
     "bump_deps": {
-      "requireWriteApproval": false,
+      "requireWriteApproval": true,
       "enabled": true,
       "allow": [
         "**"
